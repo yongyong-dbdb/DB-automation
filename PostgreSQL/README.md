@@ -1,6 +1,6 @@
 # PostgreSQL Automation
 
-PostgreSQL 운영 점검, 성능 분석, Upgrade, 권한 감사, 데이터 이관, Physical Replication Planned Switchover를 다룹니다.
+PostgreSQL 운영 점검, 성능 분석, 부하 테스트, Upgrade, 권한 감사, 데이터 이관, Physical Replication Planned Switchover를 다룹니다.
 
 ## 구성
 
@@ -9,6 +9,7 @@ PostgreSQL 운영 점검, 성능 분석, Upgrade, 권한 감사, 데이터 이�
 | `postgres-daily-check/` | 일일 운영 상태 점검 및 전일 결과 비교 |
 | `performance-check/` | System Catalog / Statistics View 기반 성능 점검 |
 | `execution-plan-analysis/` | SQL 실행계획 수집·분석 |
+| `load-test/` | CPU / Memory / Lock / I/O 부하 생성 및 모니터링 지표 검증 |
 | `Major Version Upgrade/` | Major Upgrade와 Standby 재구성 |
 | `Minor Version Upgrade/` | Minor Upgrade 전후 검증 |
 | `user-privileges-check/` | 계정·권한 감사 |
